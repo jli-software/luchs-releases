@@ -5,6 +5,17 @@ das ein Netzwerk und die Software auf einem Rechner prüft (nur hinschauen,
 keine Angriffe). Der Quelltext ist nicht öffentlich; hier liegen nur die
 Releases, aus denen sich luchs selbst aktualisiert.
 
+## Linux installieren
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/jli-software/luchs-releases/main/install-linux.sh | bash
+```
+
+Braucht `minisign` (`sudo pacman -S minisign` bzw. `sudo apt install
+minisign`). Das Skript prüft Prüfsumme und Ed25519-Signatur, legt luchs
+nach `~/.local/bin/luchs` und einen Startmenü-Eintrag an. Entfernen:
+`… | bash -s -- --entfernen`.
+
 ## Dateien je Release
 
 | Datei | Inhalt |
