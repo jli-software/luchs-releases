@@ -1,0 +1,44 @@
+# luchs – Releases
+
+Fertige, signierte Dateien von **luchs**, einem Werkzeug von JLI Software,
+das ein Netzwerk und die Software auf einem Rechner prüft (nur hinschauen,
+keine Angriffe). Der Quelltext ist nicht öffentlich; hier liegen nur die
+Releases, aus denen sich luchs selbst aktualisiert.
+
+## Dateien je Release
+
+| Datei | Inhalt |
+| --- | --- |
+| `luchs.exe` | Windows x64, Oberfläche und Befehlszeile |
+| `luchs-linux-x64.tar.gz` | Linux x64 |
+| `*.minisig` | Signatur Ed25519 (minisign) |
+| `*.minisig2` | Signatur SLH-DSA-SHA2-128s (minisign 2, Post-Quantum) |
+| `SHA256SUMS.txt` | Prüfsummen |
+
+Jede Datei ist **doppelt signiert**. luchs installiert eine neue Version
+nur, wenn **beide** Signaturen stimmen und beide genau diese Version und
+diesen Dateinamen nennen (`luchs 0.4.10 luchs.exe`). Ältere Versionen
+werden nie installiert.
+
+## Von Hand prüfen
+
+Mit [minisign](https://jedisct1.github.io/minisign/) (ab Version 0.13 für
+SLH-DSA):
+
+```bash
+minisign -Vm luchs.exe -P <Ed25519-Schlüssel>
+minisign -Vm luchs.exe -x luchs.exe.minisig2 -P <SLH-DSA-Schlüssel>
+```
+
+Öffentliche Schlüssel:
+
+```text
+Ed25519: <wird beim Anlegen eingetragen>
+SLH-DSA: <wird beim Anlegen eingetragen>
+```
+
+## Updates abschalten
+
+In luchs unter **Info** „Automatisch nach Updates suchen“ ausschalten, oder
+für Server und verwaltete Rechner die Umgebungsvariable `LUCHS_UPDATE=aus`
+setzen (gewinnt immer).
