@@ -44,8 +44,8 @@ minisign -Vm luchs.exe -x luchs.exe.minisig2 -P <SLH-DSA-Schlüssel>
 Öffentliche Schlüssel:
 
 ```text
-Ed25519: RWT2Vny80ru5m1HNsafIXwqwNkPVzjjde2SUBFnYIaMe1Tufdvtkuv4Y
-SLH-DSA: U0x2yhhIEg8P/RA3MeKjftt874RhjujUiIoLHCojJSjPkWFVva99RSlH
+Ed25519: RWQXmKR9EfRDWxsLZ0e7oYpiZ7BmzE0WnFEgyCPCodPLf0803HKTBokG
+SLH-DSA: U0w1apkEis3iBCj7jjXPlZCTwnurvd3xk7HeVGG6t2OvWXcrElJVz7Uv
 ```
 
 ## Updates abschalten

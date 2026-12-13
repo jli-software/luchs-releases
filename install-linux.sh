@@ -26,7 +26,7 @@ REPO="jli-software/luchs-releases"
 DEV_REPO="jli-software/luchs"
 ASSET="luchs-linux-x64.tar.gz"
 # Öffentlicher Ed25519-Schlüssel (gleich wie in crates/core/src/update.rs).
-ED25519_KEY="RWT2Vny80ru5m1HNsafIXwqwNkPVzjjde2SUBFnYIaMe1Tufdvtkuv4Y"
+ED25519_KEY="RWQXmKR9EfRDWxsLZ0e7oYpiZ7BmzE0WnFEgyCPCodPLf0803HKTBokG"
 
 BIN_DIR="$HOME/.local/bin"
 APP_DIR="${XDG_DATA_HOME:-$HOME/.local/share}/applications"
