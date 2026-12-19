@@ -97,24 +97,24 @@ mkdir -p "$BIN_DIR" "$APP_DIR" "$ICON_DIR"
 install -m 755 "$work/luchs" "$BIN_DIR/luchs.new"
 mv -f "$BIN_DIR/luchs.new" "$BIN"
 
-# Symbol (Kopie von assets/logo/luchs-tile.svg).
+# Symbol (Kopie von assets/logo/luchs-tile.svg, ein Test hält sie gleich).
 cat > "$ICON_DIR/luchs.svg" <<'SVG'
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
 <title>luchs – mit Kachel (in der App, Startseite, Berichte)</title>
 <defs>
-<linearGradient id="tileG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14203a"/><stop offset="1" stop-color="#060a13"/></linearGradient>
-<linearGradient id="shG" x1=".2" y1="0" x2=".8" y2="1"><stop offset="0" stop-color="#8be0ff"/><stop offset=".55" stop-color="#38bdf8"/><stop offset="1" stop-color="#0284c7"/></linearGradient>
-<radialGradient id="irisG" cx=".42" cy=".38" r=".7"><stop offset="0" stop-color="#fde68a"/><stop offset=".45" stop-color="#f59e0b"/><stop offset="1" stop-color="#c2410c"/></radialGradient>
+<linearGradient id="tileG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3a3c"/><stop offset="1" stop-color="#1c1c1e"/></linearGradient>
+<linearGradient id="shG" x1=".2" y1="0" x2=".8" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#d1d1d6"/><stop offset="1" stop-color="#8e8e93"/></linearGradient>
+<radialGradient id="irisG" cx=".42" cy=".38" r=".7"><stop offset="0" stop-color="#ffd27a"/><stop offset=".45" stop-color="#ff9f0a"/><stop offset="1" stop-color="#c93400"/></radialGradient>
 </defs>
 <rect width="256" height="256" rx="58" fill="url(#tileG)"/>
 <rect x="1.5" y="1.5" width="253" height="253" rx="56.5" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="3"/>
 <g transform="translate(28 28) scale(0.78125)">
 <path d="M128 26 C154 41 184 48 214 50 L214 118 C214 172 180 210 128 232 C76 210 42 172 42 118 L42 50 C72 48 102 41 128 26 Z" fill="url(#shG)"/>
 <path d="M128 26 C154 41 184 48 214 50 L214 118 C214 172 180 210 128 232 Z" fill="#000" opacity=".12"/>
-<path d="M128 44 C150 56 174 62 198 64 L198 118 C198 162 170 194 128 213 C86 194 58 162 58 118 L58 64 C82 62 106 56 128 44 Z" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3"/>
-<path d="M70 128 C96 92 160 92 186 128 C160 164 96 164 70 128 Z" fill="#0a1222"/>
+<path d="M128 44 C150 56 174 62 198 64 L198 118 C198 162 170 194 128 213 C86 194 58 162 58 118 L58 64 C82 62 106 56 128 44 Z" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3"/>
+<path d="M70 128 C96 92 160 92 186 128 C160 164 96 164 70 128 Z" fill="#1c1c1e"/>
 <circle cx="128" cy="128" r="25" fill="url(#irisG)"/>
-<ellipse cx="128" cy="128" rx="5.5" ry="19" fill="#0a1222"/>
+<ellipse cx="128" cy="128" rx="5.5" ry="19" fill="#1c1c1e"/>
 <circle cx="137" cy="118" r="4.5" fill="#fff" opacity=".9"/>
 </g>
 </svg>
